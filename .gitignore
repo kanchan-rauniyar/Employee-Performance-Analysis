@@ -1,0 +1,10 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+.DS_Store
